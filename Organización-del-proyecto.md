@@ -1,0 +1,1 @@
+[Planificación en Jira Software](https://juannava0208.atlassian.net/jira/software/projects/COOK/boards/1/roadmap?shared=&atlOrigin=eyJpIjoiZTcxNWQ1MWZmOWIxNGY4MjhiNzAxMDcyMjEyNjM1OTYiLCJwIjoiaiJ9)
